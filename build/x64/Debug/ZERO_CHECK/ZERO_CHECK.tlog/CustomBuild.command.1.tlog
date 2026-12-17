@@ -1,0 +1,10 @@
+^D:\SOURCE\CALYPSO\BUILD\CMAKEFILES\5A0FD23E1927A7754F86373D4F4CD707\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Source/calypso -BD:/Source/calypso/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Source/calypso/build/Calypso.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

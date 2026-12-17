@@ -1,0 +1,19 @@
+Logging started
+Missing ini file.
+Logging started
+Missing ini file.
+Logging started
+package.ini found!
+[WARN] ini file is empty.
+Logging started
+package.ini found!
+[WARN] ini file is empty.
+Logging started
+package.ini found!
+[WARN] ini file is empty.
+Logging started
+package.ini found!
+[WARN] ini file is empty.
+Logging started
+package.ini found!
+[WARN] ini file is empty.
