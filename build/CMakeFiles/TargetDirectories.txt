@@ -1,3 +1,0 @@
-D:/Source/calypso/build/CMakeFiles/Calypso.dir
-D:/Source/calypso/build/CMakeFiles/ALL_BUILD.dir
-D:/Source/calypso/build/CMakeFiles/ZERO_CHECK.dir
